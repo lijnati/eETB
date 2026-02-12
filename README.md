@@ -1,4 +1,4 @@
-# eETB — Ethiopian Birr Stablecoin
+# eETB — Ethiopian Birr Stablecoin(Development Stage)
 
 **eETB** is a fiat-backed stablecoin pegged 1:1 to the Ethiopian Birr (ETB), designed to bring the Ethiopian currency on-chain for payments, remittances, and decentralized finance.
 
